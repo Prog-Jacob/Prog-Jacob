@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=70A5FD&center=true&vCenter=true&multiline=false&width=500&height=30&lines=software+engineer+from+egypt;chess+%C2%B7+math+%C2%B7+open+source;full+stack+%40+specright)](https://github.com/Prog-Jacob)
+Full-stack engineer at Specright, from Egypt. I like chess, math and open source.
 
 </div>
 
@@ -16,9 +16,9 @@
 
 ### 🎵 Spicetify Apps
 
-**22 ★** · TypeScript · [View →](https://github.com/Prog-Jacob/spicetify-apps)
+![Stars](https://img.shields.io/github/stars/Prog-Jacob/spicetify-apps?style=flat-square&label=%E2%98%85&labelColor=1a1b27&color=70a5fd) · TypeScript · [View →](https://github.com/Prog-Jacob/spicetify-apps)
 
-Two apps for the Spotify desktop client. **Data Porter** exports/imports your full library. **Constellation** visualizes your Spotify as an interactive graph of songs, artists, and albums.
+Two apps for the Spotify desktop client. **Data Porter** backs up your library and moves it between accounts. **Constellation** draws it as a live map of songs, artists, albums, playlists and friends.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -29,12 +29,12 @@ Two apps for the Spotify desktop client. **Data Porter** exports/imports your fu
 
 ### 🧠 EEG Watermarking Research
 
-**3 ★** · Python · [View →](https://github.com/Prog-Jacob/watermarking-eeg-models)
+![Stars](https://img.shields.io/github/stars/Prog-Jacob/watermarking-eeg-models?style=flat-square&label=%E2%98%85&labelColor=1a1b27&color=70a5fd) · Python · [Paper →](https://arxiv.org/abs/2502.05931) · [Code →](https://github.com/Prog-Jacob/watermarking-eeg-models)
 
-Cryptographic watermarks for EEG neural networks. Under 5% accuracy loss, survives pruning, fine-tuning, and transfer learning. Three architectures, DEAP dataset.
+Cryptographic watermarks for EEG neural networks. At most 5% accuracy loss. Survives pruning, fine-tuning, and transfer learning. Three architectures, DEAP dataset.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Research](https://img.shields.io/badge/Research_Paper-4285F4?style=flat-square&logo=googlescholar&logoColor=white)
 
 </td>
@@ -44,9 +44,9 @@ Cryptographic watermarks for EEG neural networks. Under 5% accuracy loss, surviv
 
 ### 🎬 Allthings Egypt Cinema
 
-**4 ★** · Python · [View →](https://github.com/Prog-Jacob/allthings-egypt-cinema)
+![Stars](https://img.shields.io/github/stars/Prog-Jacob/allthings-egypt-cinema?style=flat-square&label=%E2%98%85&labelColor=1a1b27&color=70a5fd) · Python · [View →](https://github.com/Prog-Jacob/allthings-egypt-cinema)
 
-**6,479 Egyptian films** cross-referenced across IMDb, TMDb, and Letterboxd. LLM-powered Franco-Arabic title matching. Published on Letterboxd.
+**6,600+ films** from or about Egypt, cross-referenced across IMDb, TMDb, and Letterboxd. LLM-powered Franco-Arabic title matching. [See the list on Letterboxd](https://letterboxd.com/prog_jacob/list/allthings-egypt/).
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Scraping](https://img.shields.io/badge/Web_Scraping-47A248?style=flat-square&logo=selenium&logoColor=white)
@@ -71,15 +71,22 @@ Generates conflict-free university schedules and bulk-registers your courses in 
 <summary><b>More projects</b></summary>
 <br>
 
-| Project                                                                                  | What it does                                                               |
-| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [🔔 ntfy-agent](https://github.com/Prog-Jacob/ntfy-agent)                                | Pings your phone when your AI agent needs you                              |
-| [⚡ habit](https://github.com/Prog-Jacob/habit)                                          | Claude Code plugin: learns your patterns, builds a reusable prompt library |
-| [♟ Chess Tournament Generator](https://github.com/Prog-Jacob/chess-tournament-generator) | Genetic algorithms + stats for optimal tournament brackets                 |
-| [🔍 Billion Edit Distance](https://github.com/Prog-Jacob/billion-edit-distance)          | Fuzzy string matching at scale: ANN, phonetics, embeddings, DB indices     |
-| [🦀 Marketplace App](https://github.com/Prog-Jacob/marketplace-app)                      | Full-stack Rust (gRPC, Meilisearch, Stripe) + React                        |
+| Project                                                                                  | What it does                                                           |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| [⚡ habit](https://github.com/Prog-Jacob/habit)                                          | Learns how you work from your prompts, for Claude Code and Cursor      |
+| [🔔 ntfy-agent](https://github.com/Prog-Jacob/ntfy-agent)                                | Pings your phone when a coding agent finishes or needs you             |
+| [✂️ grice](https://github.com/Prog-Jacob/grice)                                          | Makes coding agents answer at the size of the question                 |
+| [♟ Chess Tournament Generator](https://github.com/Prog-Jacob/chess-tournament-generator) | Genetic algorithms + stats for optimal tournament brackets             |
+| [🔍 Billion Edit Distance](https://github.com/Prog-Jacob/billion-edit-distance)          | Fuzzy string matching at scale: ANN, phonetics, embeddings, DB indices |
+| [🦀 Marketplace App](https://github.com/Prog-Jacob/marketplace-app)                      | Full-stack Rust (gRPC, Meilisearch, Stripe) + React                    |
 
 </details>
+
+<br>
+
+## Open Source
+
+♞ **Lichess:** I added clock times and move annotations to its game GIF exports, in [lila](https://github.com/lichess-org/lila/pull/19154) and [lila-gif](https://github.com/lichess-org/lila-gif/pull/202).
 
 <br>
 
